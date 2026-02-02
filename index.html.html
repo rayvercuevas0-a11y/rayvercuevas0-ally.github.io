@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mga Kuwento, Mga Kultura</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-overlay: rgba(252, 250, 247, 0.92); 
+            --dark-brown: #3e2723;
+            --accent-brown: #8d6e63;
+            --soft-brown: #d7ccc8;
+            --text-main: #2c2c2c;
+        }
+
+        body {
+            background: url('arab.JPG') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Inter', sans-serif;
+            color: var(--text-main);
+            margin: 0;
+        }
+
+        .main-column {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: var(--bg-overlay);
+            backdrop-filter: blur(10px); 
+            min-height: 100vh;
+            padding: 40px 50px;
+            box-shadow: 0 0 50px rgba(0,0,0,0.2);
+        }
+
+        h1 { 
+            font-family: 'Playfair Display', serif; 
+            font-size: 3rem; /* Large Main Title */
+            color: var(--dark-brown); 
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+        h2 { 
+            font-family: 'Playfair Display', serif; 
+            font-size: 2.2rem; /* Distinct Country Titles */
+            color: var(--dark-brown);
+            margin-top: 10px;
+        }
+        h5 { font-size: 0.9rem; letter-spacing: 1px; }
+        
+        header { padding: 50px 0; border-bottom: 3px solid var(--dark-brown); margin-bottom: 40px; }
+        .subtitle { font-size: 1.1rem; color: var(--accent-brown); }
+
+        .pambungad-box { 
+            padding: 25px; 
+            border-left: 5px solid var(--accent-brown); 
+            background: rgba(141, 110, 99, 0.08); 
+            margin-bottom: 50px; 
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        section { margin-bottom: 80px; }
+        .section-tag { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 3px; color: var(--accent-brown); display: block; }
+        .meta-info { font-size: 0.85rem; font-weight: 600; color: var(--accent-brown); margin-bottom: 15px; border-bottom: 1px solid var(--soft-brown); padding-bottom: 5px; }
+
+        .photo-grid { margin: 20px 0; }
+        .photo-box { width: 100%; aspect-ratio: 1/1; background-color: var(--soft-brown); border: 1px solid var(--accent-brown); object-fit: cover; }
+
+        .culture-list { list-style: none; padding-left: 0; margin-top: 15px; }
+        .culture-list li { padding: 8px 0; border-bottom: 1px solid rgba(215, 204, 200, 0.3); font-size: 0.85rem; }
+        .culture-list li::before { content: "■ "; color: var(--dark-brown); margin-right: 10px; }
+
+        .video-feature-box { background: var(--dark-brown); color: #fff; padding: 60px 30px; text-align: center; margin-bottom: 60px; }
+        .video-feature-box h3 { font-family: 'Playfair Display', serif; color: #fff; font-size: 2.2rem; margin-bottom: 20px; }
+        .video-btn { display: inline-block; border: 1px solid #fff; color: #fff; padding: 12px 35px; text-decoration: none; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 2px; transition: 0.3s; }
+        .video-btn:hover { background: #fff; color: var(--dark-brown); }
+
+		.author-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 15px; margin-top: 30px; }
+		.author-card { text-align: center; }
+		.author-img { width: 100%; aspect-ratio: 1/1; border: 1px solid var(--dark-brown); background: #eee; margin-bottom: 10px; }
+		.author-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+		.author-name { font-size: 0.7rem; font-weight: 600; color: var(--dark-brown); text-transform: uppercase; line-height: 1.2; }
+		}
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.8rem; }
+            .main-column { padding: 30px 20px; }
+        }
+		
+    </style>
+</head>
+<body>
+
+<div class="main-column">
+    <header>
+        <h1>Mga Kuwento, Mga Kultura</h1>
+        <p class="subtitle mb-0"><b>Pagkilala sa Pagkakakilanlan ng mga Bansa sa Pamamagitan ng Akdang Pampanitikan</b></p>
+    </header>
+
+    <div class="pambungad-box">
+        Ang panitikan ay nagpapakita ng tunay na buhay ng isang bayan. Sa bawat kuwento, makikita mo ang pamilya, pananampalataya, pamumuno, at ugnayan ng tao. Sa blog na ito, makikilala mo ang Israel, India, Pakistan, at Iraq sa pamamagitan ng kanilang mga akdang pampanitikan. Ang mga akdang ito ay tumutulong sa iyo na maunawaan ang kultura at pagkakakilanlan ng bawat bansa.
+    </div>
+
+    <section>
+        <span class="section-tag">Kanlurang Asya</span>
+        <h2>Israel</h2>
+        <div class="meta-info">Akda: Parabula ng Alibughang Anak</div>
+        <p>Ang parabula ay kuwento ng isang anak na umalis sa tahanan upang hanapin ang kalayaan. Sa kanyang pagbabalik, sinalubong siya ng ama nang may awa at pagtanggap.</p>
+        
+        <div class="row g-2 photo-grid">
+            <div class="col-4"><img src="is1.jpg" class="photo-box"></div>
+            <div class="col-4"><img src="is2.jpg" class="photo-box"></div>
+            <div class="col-4"><img src="is3.jpg" class="photo-box"></div>
+        </div>
+
+        <ul class="culture-list">
+            <li>Malakas na ugnayan ng pamilya</li>
+            <li>Mataas na respeto sa ama bilang pinuno</li>
+            <li>Inaasahang pagsunod ng anak sa magulang</li>
+            <li>Kaugalian ng mana na nagbibigay higit sa panganay</li>
+            <li>Pagpapahalaga sa awa at kapatawaran</li>
+            <li>Pagtanggap at pagbibigay ng ikalawang pagkakataon</li>
+        </ul>
+		<p>Ipinapakita ng parabula ang kahalagahan ng pamilya at kapatawaran. Ipinapakita rin nito ang pagmamahal ng magulang at ang pagbibigay ng panibagong pagkakataon.<p>
+    </section>
+
+    <section>
+        <span class="section-tag">Timog Asya</span>
+        <h2>India</h2>
+        
+        <div class="mb-4">
+            <div class="meta-info">Akda: Mahatma Gandhi</div>
+            <p>Ipinakilala sa akda ang buhay ni Mahatma Gandhi bilang pinuno ng mapayapang pakikibaka. Ipinaglaban niya ang kalayaan ng India sa tahimik na paraan.
+</p>
+            <ul class="culture-list">
+                <li>Pagtataguyod ng pamamahala sa sarili</li>
+                <li>Pagpapahalaga sa sariling produkto</li>
+                <li>Pagsasakripisyo para sa bayan</li>
+                <li>Disiplina at payak na pamumuhay</li>
+            </ul>
+		<p>Ipinapakita ng akda na ang tunay na lakas ay nagmumula sa disiplina at malasakit sa kapwa at bayan.</p>
+
+        </div>
+
+        <div class="row g-2 photo-grid">
+            <div class="col-4"><img src="in1.jpg" class="photo-box"></div>
+            <div class="col-4"><img src="in2.jpg" class="photo-box"></div>
+            <div class="col-4"><img src="in3.jpg" class="photo-box"></div>
+        </div>
+
+        <div>
+            <div class="meta-info">Akda: Ang Pinagmulan ng Tatlumpu’t Dalawang Kuwento ng Trono</div>
+            <p>Ang kuwento ay tungkol sa isang binatang Brahman na may pambihirang talino. Sa kabila ng kahirapan, nanaig ang karunungan at respeto sa pamilya.
+</p>
+            <ul class="culture-list">
+                <li>Pagkakaisa ng pamilya</li>
+                <li>Suporta sa magulang at asawa</li>
+                <li>Paggalang sa aral ng nakatatanda</li>
+            </ul>
+		<p>Ipinapakita ng akda na ang talino at asal ang tunay na yaman ng tao, hindi ang estado sa buhay.
+</p>
+        </div>
+    </section>
+
+    <section>
+        <span class="section-tag">Timog Asya</span>
+        <h2>Pakistan</h2>
+        <div class="meta-info">Akda: Sino ang Nagkaloob?</div>
+        <p>Isang ama ang nagtatanong sa kanyang mga anak tungkol sa pinagmumulan ng lahat ng biyaya. Nagdulot ito ng hidwaan sa pamilya.
+</p>
+        
+        <div class="row g-2 photo-grid">
+            <div class="col-4"><img src="pk1.jpg" class="photo-box"></div>
+            <div class="col-4"><img src="pk2.jpg" class="photo-box"></div>
+            <div class="col-4"><img src="pk3.jpg" class="photo-box"></div>
+        </div>
+
+        <ul class="culture-list">
+            <li>Matibay na pananalig sa Diyos</li>
+            <li>Pagsunod sa kagustuhan ng pamilya</li>
+            <li>Ama bilang pinuno ng tahanan</li>
+            <li>Paggalang sa nakatatanda</li>
+            <li>Pag-iingat sa dangal at reputasyon ng pamilya</li>
+        </ul>
+		<p>Ipinapakita ng kuwento na ang lahat ng biyaya ay nagmumula sa Diyos at mahalaga ang pagpapakumbaba at pananampalataya.</p>
+
+    </section>
+
+    <section>
+        <span class="section-tag">Kanlurang Asya</span>
+        <h2>Iraq</h2>
+        <div class="meta-info">Akda: Epiko ni Gilgamesh</div>
+        <p>Ang epiko ay tungkol sa buhay ni Gilgamesh, hari ng Uruk. Sa kanyang paglalakbay, natutunan niya ang halaga ng pagkakaibigan at pagbabago.
+</p>
+        
+        <div class="row g-2 photo-grid">
+            <div class="col-4"><img src="iq1.jpg" class="photo-box"></div>
+            <div class="col-4"><img src="iq2.jpg" class="photo-box"></div>
+            <div class="col-4"><img src="iq3.jpg" class="photo-box"></div>
+        </div>
+
+        <ul class="culture-list">
+            <li>Pagsamba sa maraming diyos (Enlil at Ishtar)</li>
+            <li>Mga templo bilang sentro ng pamumuhay</li>
+            <li>Paggamit ng cuneiform sa pagtatala ng kasaysayan</li>
+            <li>Pagpapahalaga sa tapang at talino ng pinuno</li>
+            <li>Tapat na pagkakaibigan bilang mahalagang ugnayan</li>
+        </ul>
+		<p>Ipinapakita ng epiko na ang kapangyarihan ay nagbabago sa pamamagitan ng pag-ibig, pagkakaibigan, at karanasan.
+</p>
+    </section>
+	<div class="pambungad-box">
+Ang mga akdang pampanitikan mula sa Kanlurang Asya at Timog Asya ay nagpapakita ng lalim ng kanilang kultura. Sa bawat kuwento, mas nauunawaan mo ang kanilang paniniwala at pamumuhay. Sa pamamagitan ng panitikan, nagiging mas malinaw ang pagkakakilanlan ng bawat bansa at mas lumalalim ang paggalang sa kultura ng Asya.
+    </div>
+
+    <div class="video-feature-box">
+        <span class="small text-uppercase" style="letter-spacing: 3px;">Palatastas</span>
+        <h3>Community Isda Bagsakan</h3>
+        <p class="small opacity-75">Isang maikling presentasyon o dokumentaryo tungkol isang programang nagsasaayos ng ekonomiya ng bansa.</p>
+        <a href="ap peta.mp4" class="video-btn">I-PLAY ANG VIDEO</a>
+    </div>
+
+    <section class="authors-section">
+        <h5 class="text-center small text-uppercase mb-4" style="letter-spacing: 2px;">Ang mga May-akda</h5>
+        <div class="author-grid">
+            <div class="author-card"><div class="author-img"><img src="1.jpg"></div><div class="author-name">Rayver Cuevas</div></div>
+            <div class="author-card"><div class="author-img"><img src="5.jpg"></div><div class="author-name">Rhian Ling</div></div>
+            <div class="author-card"><div class="author-img"><img src="3.jpg"></div><div class="author-name">Adrienne Valencia</div></div>
+            <div class="author-card"><div class="author-img"><img src="4.jpg"></div><div class="author-name">Stanley Camit</div></div>
+            <div class="author-card"><div class="author-img"><img src="2.jpg"></div><div class="author-name">Eduardo Agbayani</div></div>
+        </div>
+    </section>
+
+    <footer class="text-center py-5 border-top">
+        <p class="small text-muted mb-0"> Computer & Filipino 9 3rd Quarter Performance Task</p>
+    </footer>
+</div>
+
+</body>
+</html>
